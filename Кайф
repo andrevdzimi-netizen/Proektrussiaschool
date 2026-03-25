@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школьные исследовательские проекты | Заказать работу</title>
+    <meta name="description" content="Помощь в написании исследовательских работ, презентаций, оформлении по ГОСТ. Оставьте заявку, и мы ответим!">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #ffffff;
+            color: #1f2937;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .header {
+            background: white;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            padding: 16px 0;
+            z-index: 10;
+        }
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .nav a {
+            margin-left: 24px;
+            text-decoration: none;
+            color: #4b5563;
+            font-weight: 500;
+        }
+        .nav a:hover {
+            color: #2563eb;
+        }
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #2563eb;
+            color: #2563eb;
+        }
+        .btn-outline:hover {
+            background: #2563eb;
+            color: white;
+        }
+        .hero {
+            text-align: center;
+            padding: 80px 0 60px;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #1f2937, #2563eb);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #4b5563;
+            max-width: 700px;
+            margin: 0 auto 32px;
+        }
+        .section {
+            padding: 70px 0;
+            border-top: 1px solid #eef2ff;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 48px;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+        }
+        .service-card {
+            background: #f9fafb;
+            border-radius: 28px;
+            padding: 28px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .examples {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+        .example-item {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            border-left: 4px solid #2563eb;
+        }
+        .contact-card {
+            max-width: 700px;
+            margin: 0 auto;
+            background: #f9fafb;
+            border-radius: 36px;
+            padding: 40px;
+            text-align: center;
+        }
+        .email-badge {
+            background: #e0e7ff;
+            display: inline-block;
+            padding: 8px 24px;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1e3a8a;
+            margin: 20px 0;
+        }
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 12px 18px;
+            border: 1px solid #d1d5db;
+            border-radius: 28px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+        .form-submit {
+            background: #2563eb;
+            color: white;
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .form-submit:hover {
+            background: #1d4ed8;
+        }
+        .form-status {
+            margin-top: 16px;
+            font-size: 0.9rem;
+            color: #16a34a;
+        }
+        footer {
+            background: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 40px 0;
+        }
+        footer a {
+            color: #9ca3af;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .section-title { font-size: 1.6rem; }
+            .header .container { flex-direction: column; }
+            .nav a { margin: 0 12px; }
+        }
+    </style>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="logo">📚 ШкольныйПроект</div>
+        <div class="nav">
+            <a href="#services">Услуги</a>
+            <a href="#examples">Примеры</a>
+            <a href="#contact">Контакты</a>
+            <a href="mailto:andrevdzimi@gmail.com" class="btn btn-outline">Написать</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="hero">
+        <div class="container">
+            <h1>Помощь в исследовательских работах для школьников</h1>
+            <p>Выбор темы, эксперименты, оформление по ГОСТ, презентации — сделаем всё, чтобы вы получили отличную оценку.</p>
+            <a href="#contact" class="btn">Оставить заявку</a>
+            <a href="mailto:andrevdzimi@gmail.com" class="btn btn-outline" style="margin-left: 12px;">Связаться по почте</a>
+        </div>
+    </div>
+
+    <div class="section" id="services">
+        <div class="container">
+            <h2 class="section-title">Что мы предлагаем</h2>
+            <div class="services">
+                <div class="service-card">
+                    <div style="font-size: 2.5rem;">🔬</div>
+                    <h3>Исследовательские работы</h3>
+                    <p>Полный цикл: от формулировки гипотезы до анализа результатов и защиты.</p>
+                </div>
+                <div class="service-card">
+                    <div style="font-size: 2.5rem;">📊</div>
+                    <h3>Презентации и доклады</h3>
+                    <p>Красивое оформление, структурированный текст, речь для защиты.</p>
+                </div>
+                <div class="service-card">
+                    <div style="font-size: 2.5rem;">📖</div>
+                    <h3>Оформление по ГОСТ</h3>
+                    <p>Список литературы, сноски, титульный лист — всё по требованиям.</p>
+                </div>
+                <div class="service-card">
+                    <div style="font-size: 2.5rem;">⚡</div>
+                    <h3>Срочные доработки</h3>
+                    <p>Если сроки поджимают — поможем быстро довести работу до идеала.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="examples" style="background: #fefce8;">
+        <div class="container">
+            <h2 class="section-title">Примеры выполненных тем</h2>
+            <div class="examples">
+                <div class="example-item">
+                    <h3>Влияние гаджетов на успеваемость</h3>
+                    <p>Анкетирование, статистика, рекомендации. Оценка 5.</p>
+                </div>
+                <div class="example-item">
+                    <h3>Микропластик в воде</h3>
+                    <p>Лабораторный анализ, 1 место на городской НПК.</p>
+                </div>
+                <div class="example-item">
+                    <h3>Нейросети в школе</h3>
+                    <p>Обзор AI-инструментов, создание чат-бота для учеников.</p>
+                </div>
+                <div class="example-item">
+                    <h3>Экология моего двора</h3>
+                    <p>Полевое исследование, карты, презентация и буклет.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="contact">
+        <div class="container">
+            <div class="contact-card">
+                <h2>Оставьте заявку</h2>
+                <p>Заполните форму — мы свяжемся с вами в течение нескольких часов.</p>
+                <div class="email-badge">
+                    ✉️ andrevdzimi@gmail.com
+                </div>
+
+                <!-- ФОРМА ОТПРАВКИ НА FORMPREE -->
+                <form id="orderForm" action="ВАШ_ENDPOINT" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Ваш email" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="topic">
+                            <option value="Исследовательская работа">Исследовательская работа</option>
+                            <option value="Презентация">Презентация</option>
+                            <option value="Оформление по ГОСТ">Оформление по ГОСТ</option>
+                            <option value="Срочный заказ">Срочный заказ</option>
+                            <option value="Другое">Другое</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="4" placeholder="Опишите тему, класс, сроки..." required></textarea>
+                    </div>
+                    <!-- скрытое поле для защиты от спама (Formspree рекомендует) -->
+                    <input type="text" name="_gotcha" style="display:none">
+                    <button type="submit" class="form-submit">📩 Отправить заявку</button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+                <p style="margin-top: 20px; font-size: 0.85rem;">Или напишите нам напрямую: <a href="mailto:andrevdzimi@gmail.com">andrevdzimi@gmail.com</a></p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 ШкольныйПроект | Помощь в исследовательских работах</p>
+        <p>📧 andrevdzimi@gmail.com | Работаем онлайн по всей России</p>
+    </div>
+</footer>
+
+<script>
+    const form = document.getElementById('orderForm');
+    const statusDiv = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        statusDiv.textContent = 'Отправка...';
+        statusDiv.style.color = '#2563eb';
+
+        const formData = new FormData(form);
+        try {
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body: formData,
+                headers: { 'Accept': 'application/json' }
+            });
+            if (response.ok) {
+                statusDiv.textContent = '✅ Заявка отправлена! Мы свяжемся с вами в ближайшее время.';
+                statusDiv.style.color = '#16a34a';
+                form.reset();
+            } else {
+                const errorData = await response.json();
+                statusDiv.textContent = '❌ Ошибка: ' + (errorData.error || 'Попробуйте ещё раз или напишите на почту.');
+                statusDiv.style.color = '#dc2626';
+            }
+        } catch (error) {
+            statusDiv.textContent = '❌ Ошибка сети. Пожалуйста, проверьте соединение или напишите на почту.';
+            statusDiv.style.color = '#dc2626';
+        }
+    });
+</script>
+</body>
+</html>
